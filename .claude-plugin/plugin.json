@@ -14,6 +14,11 @@
     "privacy",
     "owasp",
     "genai",
-    "compliance"
+    "compliance",
+    "top-10",
+    "api-security",
+    "asvs",
+    "web-security",
+    "data-protection"
   ]
 }
